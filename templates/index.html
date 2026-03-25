@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Biography Generator</title>
+</head>
+<body>
+    <h1>AI Biography Generator</h1>
+
+    <form method="POST">
+        <label for="name">Name:</label><br>
+        <input type="text" name="name" id="name" required><br><br>
+
+        <label for="role">Role:</label><br>
+        <input type="text" name="role" id="role" required><br><br>
+
+        <label for="hobbies">Hobbies (comma-separated):</label><br>
+        <input type="text" name="hobbies" id="hobbies" required><br><br>
+
+        <button type="submit">Generate Biography</button>
+    </form>
+
+    {% if bio %}
+        <h2>Generated Biography:</h2>
+        <p>{{ bio }}</p>
+    {% endif %}
+
+</body>
+</html>
